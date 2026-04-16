@@ -53,6 +53,7 @@ else:
     VIDEO_PROCESSOR_MAPPING_NAMES = OrderedDict(
         [
             ("ernie4_5_vl_moe", "Ernie4_5_VLMoeVideoProcessor"),
+            ("exaone4_5", "Exaone4_5_VideoProcessor"),
             ("gemma4", "Gemma4VideoProcessor"),
             ("glm46v", "Glm46VVideoProcessor"),
             ("glm4v", "Glm4vVideoProcessor"),

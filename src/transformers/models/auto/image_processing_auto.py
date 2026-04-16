@@ -119,6 +119,7 @@ else:
                 "ernie4_5_vl_moe",
                 {"torchvision": "Ernie4_5_VLMoeImageProcessor", "pil": "Ernie4_5_VLMoeImageProcessorPil"},
             ),
+            ("exaone4_5", {"torchvision": "Exaone4_5_ImageProcessor", "pil": "Exaone4_5_ImageProcessorPil"}),
             ("flava", {"torchvision": "FlavaImageProcessor", "pil": "FlavaImageProcessorPil"}),
             ("florence2", {"torchvision": "CLIPImageProcessor", "pil": "CLIPImageProcessorPil"}),
             ("focalnet", {"torchvision": "BitImageProcessor", "pil": "BitImageProcessorPil"}),
